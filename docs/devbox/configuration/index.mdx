@@ -18,7 +18,7 @@ description:
 }
 ```
 
-### Packages[​](#packages "Direct link to Packages")
+### Packages[](#packages "Direct link to Packages")
 
 This is a list or map of Nix packages that should be installed in your Devbox shell and containers.
 These packages will only be installed and available within your shell, and will have precedence over
@@ -84,7 +84,7 @@ For example:
 Note that `devbox add` will automatically format `packages` based on the options and packages that
 you provide.
 
-#### Pinning a Specific Version of a Package[​](#pinning-a-specific-version-of-a-package "Direct link to Pinning a Specific Version of a Package")
+#### Pinning a Specific Version of a Package[](#pinning-a-specific-version-of-a-package "Direct link to Pinning a Specific Version of a Package")
 
 You can pin a specific version of a package by adding a `@` followed by the version number to the
 end of the package name. For example, to pin the `go` package to version `1.19`, you can run
@@ -101,7 +101,7 @@ the latest version of `python` with major version `3`.
 
 To see a list of packages and their available versions, you can run `devbox search <pkg>`.
 
-#### Adding Packages from Flakes[​](#adding-packages-from-flakes "Direct link to Adding Packages from Flakes")
+#### Adding Packages from Flakes[](#adding-packages-from-flakes "Direct link to Adding Packages from Flakes")
 
 You can add packages from flakes by adding a reference to the flake in the `packages` list in your
 `devbox.json`. We currently support installing Flakes from Github and local paths.
@@ -126,7 +126,7 @@ You can add packages from flakes by adding a reference to the flake in the `pack
 
 To learn more about using flakes, see the [Using Flakes](/docs/devbox/guides/using-flakes/) guide.
 
-#### Adding Platform Specific Packages[​](#adding-platform-specific-packages "Direct link to Adding Platform Specific Packages")
+#### Adding Platform Specific Packages[](#adding-platform-specific-packages "Direct link to Adding Platform Specific Packages")
 
 You can choose to include or exclude your packages on specific platforms by adding a `platforms` or
 `excluded_platforms` field to your package definition. This is useful if you need to install
@@ -164,7 +164,7 @@ The platforms below are also supported, but require you to build packages from s
 - `i686-linux`
 - `armv7l-linux`
 
-#### Disabling Built-in Plugins[​](#disabling-built-in-plugins "Direct link to Disabling Built-in Plugins")
+#### Disabling Built-in Plugins[](#disabling-built-in-plugins "Direct link to Disabling Built-in Plugins")
 
 Some packages include builtin plugins or services that are automatically started when the package is
 installed. You can disable these plugins using `devbox add <package> --disable-plugin`, or by
@@ -181,7 +181,7 @@ setting the `disable_plugin` field to `true` in your package definition:
 }
 ```
 
-### Env[​](#env "Direct link to Env")
+### Env[](#env "Direct link to Env")
 
 This is a a map of key-value pairs that should be set as Environment Variables when activating
 `devbox shell`, running a script with `devbox run`, or starting a service. These variables will only
@@ -201,12 +201,12 @@ For example, you could set variable `$FOO` to `bar` by adding the following to y
 Currently, you can only set values using string literals, `$PWD`, and `$PATH`. Any other values with
 environment variables will not be expanded when starting your shell.
 
-### Env From[​](#env-from "Direct link to Env From")
+### Env From[](#env-from "Direct link to Env From")
 
 Env from takes a string for loading environment variables into your shells and scripts. Currently it
 supports loading from two sources: .env files, and Jetify Secrets.
 
-#### .env Files[​](#env-files "Direct link to .env Files")
+#### .env Files[](#env-files "Direct link to .env Files")
 
 You can load environment variables from a `.env` file by adding the path to the file in the
 `env_from` field (the file must end with `.env`). This is useful for loading secrets or other
@@ -222,7 +222,7 @@ This will load the environment variables from the `.env` file into your shell wh
 `devbox shell` or `devbox run`. Note that environment variables set in the `.env` file will be
 overridden if the same variable is set directly in your `devbox.json`
 
-#### Jetify Secrets[​](#jetify-secrets "Direct link to Jetify Secrets")
+#### Jetify Secrets[](#jetify-secrets "Direct link to Jetify Secrets")
 
 You can securely load secrets from Jetify Secrets by running `devbox secrets init` and creating a
 project in Jetify Cloud. This will add the `jetify-cloud` field to `env_from` in your project.
@@ -236,13 +236,13 @@ project in Jetify Cloud. This will add the `jetify-cloud` field to `env_from` in
 Note that setting secrets securely with Jetify Secrets requires a Jetify Cloud account. For more
 information, see the [Jetify Secrets](/docs/cloud/secrets/) guide.
 
-### Shell[​](#shell "Direct link to Shell")
+### Shell[](#shell "Direct link to Shell")
 
 The Shell object defines init hooks and scripts that can be run with your shell. Right now two
 fields are supported: `init_hook`, which run a set of commands every time you start a devbox shell,
 and `scripts`, which are commands that can be run using `devbox run`
 
-#### Init Hook[​](#init-hook "Direct link to Init Hook")
+#### Init Hook[](#init-hook "Direct link to Init Hook")
 
 The init hook is used to run shell commands before the shell finishes setting up. This hook runs
 after any other `~/.*rc` scripts, allowing you to override environment variables or further
@@ -275,7 +275,7 @@ Welcome! See CONTRIBUTING.md for tips on contributing to devbox.
 📦 devbox>
 ```
 
-#### Scripts[​](#scripts "Direct link to Scripts")
+#### Scripts[](#scripts "Direct link to Scripts")
 
 Scripts are commands that are executed in your Devbox shell using `devbox run <script_name>`. They
 can be used to start up background process (like databases or servers), or to run one off commands
@@ -306,7 +306,7 @@ To run multiple commands in a single script, you can pass them as an array:
 }
 ```
 
-### Include[​](#include "Direct link to Include")
+### Include[](#include "Direct link to Include")
 
 Includes can be used to explicitly add extra configuration from
 [plugins](/docs/devbox/guides/plugins/) to your Devbox project. Plugins are parsed and merged in the
@@ -331,7 +331,7 @@ take precedence.
 }
 ```
 
-### Example: A Rust Devbox[​](#example-a-rust-devbox "Direct link to Example: A Rust Devbox")
+### Example: A Rust Devbox[](#example-a-rust-devbox "Direct link to Example: A Rust Devbox")
 
 An example of a devbox configuration for a Rust project called `hello_world` might look like the
 following:

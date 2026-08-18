@@ -2,7 +2,7 @@
 title: "direnv"
 ---
 
-## direnv[​](#direnv "Direct link to direnv")
+## direnv[](#direnv "Direct link to direnv")
 
 ---
 
@@ -10,14 +10,14 @@ title: "direnv"
 unique environment variables per directory in your file system. This guide covers how to configure
 direnv to seamlessly work with a devbox project.
 
-### Prerequisites[​](#prerequisites "Direct link to Prerequisites")
+### Prerequisites[](#prerequisites "Direct link to Prerequisites")
 
 - Install direnv and hook it to your shell. Follow
   [this guide](https://direnv.net/#basic-installation) if you haven't done it.
 
-### Setting up Devbox Shell and direnv[​](#setting-up-devbox-shell-and-direnv "Direct link to Setting up Devbox Shell and direnv")
+### Setting up Devbox Shell and direnv[](#setting-up-devbox-shell-and-direnv "Direct link to Setting up Devbox Shell and direnv")
 
-#### New Project[​](#new-project "Direct link to New Project")
+#### New Project[](#new-project "Direct link to New Project")
 
 If you have direnv installed, Devbox will generate an .envrc file when you run
 `devbox generate direnv` and enables it by running `direnv allow` in the background:
@@ -36,7 +36,7 @@ Changes to `devbox.json` automatically trigger direnv to reset the environment. 
 `.envrc` file doesn't need any further configuration. Just having the generated file along with an
 installed direnv and Devbox is enough to make direnv integrate with Devbox.
 
-#### Existing Project[​](#existing-project "Direct link to Existing Project")
+#### Existing Project[](#existing-project "Direct link to Existing Project")
 
 For an existing project, you can add a `.envrc` file by running `devbox generate direnv`:
 
@@ -51,7 +51,7 @@ direnv: using devbox
 The generated `.envrc` file doesn't need any further configuration. Just having the generated file
 along with installed direnv and Devbox, is enough to make direnv integration with Devbox work.
 
-#### Adding Custom Env Variables or Env Files to your Direnv Config[​](#adding-custom-env-variables-or-env-files-to-your-direnv-config "Direct link to Adding Custom Env Variables or Env Files to your Direnv Config")
+#### Adding Custom Env Variables or Env Files to your Direnv Config[](#adding-custom-env-variables-or-env-files-to-your-direnv-config "Direct link to Adding Custom Env Variables or Env Files to your Direnv Config")
 
 In some cases, you may want to override certain environment variables in your Devbox config when
 running it locally. You can add custom environment variables from the command line or from a file
@@ -104,7 +104,7 @@ eval "$(devbox generate direnv --print-envrc --env-file .env.devbox)"
 Note that if Devbox cannot find the env file provided to the flag, it will ignore the flag and load
 your Devbox shell environment as normal
 
-### Global settings for direnv[​](#global-settings-for-direnv "Direct link to Global settings for direnv")
+### Global settings for direnv[](#global-settings-for-direnv "Direct link to Global settings for direnv")
 
 Note that every time changes are made to `devbox.json` via `devbox add ...`, `devbox rm ...` or
 directly editing the file, requires `direnv allow` to run so that `direnv` can setup the new
@@ -120,7 +120,7 @@ prefix = [ "/absolute/path/to/project" ]
 
 ```
 
-### Direnv Limitations[​](#direnv-limitations "Direct link to Direnv Limitations")
+### Direnv Limitations[](#direnv-limitations "Direct link to Direnv Limitations")
 
 Direnv works by creating a sub-shell using your `.envrc` file, your `devbox.json`, and other direnv
 related files, and then exporting the diff in environment variables into your current shell. This
@@ -136,7 +136,7 @@ imposes some limitations on what it can load into your shell:
 Note that sourcing aliases, functions, and `$PS1` should work as expected when using `devbox shell`,
 `devbox run`, and `devbox services`
 
-### VSCode setup with direnv[​](#vscode-setup-with-direnv "Direct link to VSCode setup with direnv")
+### VSCode setup with direnv[](#vscode-setup-with-direnv "Direct link to VSCode setup with direnv")
 
 To seamlessly integrate VSCode with a direnv environment, follow these steps:
 

@@ -6,7 +6,7 @@ description:
   for the package in your project."
 ---
 
-## The Nixpkgs Repository and the Devbox Search Index[​](#the-nixpkgs-repository-and-the-devbox-search-index "Direct link to The Nixpkgs Repository and the Devbox Search Index")
+## The Nixpkgs Repository and the Devbox Search Index[](#the-nixpkgs-repository-and-the-devbox-search-index "Direct link to The Nixpkgs Repository and the Devbox Search Index")
 
 Devbox installs packages using the [Nix Package Manager](https://nixos.org). Nix maintains over
 80,000 build definitions in a Github repo at [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs).
@@ -18,9 +18,9 @@ maintaining a search index that maps package names and version numbers to their 
 commit in the Nixpkgs repository. Devbox users can select packages by providing the package name and
 version without looking up a Nixpkg commit.
 
-## Pinning a Package Version[​](#pinning-a-package-version "Direct link to Pinning a Package Version")
+## Pinning a Package Version[](#pinning-a-package-version "Direct link to Pinning a Package Version")
 
-### Searching for Available Packages[​](#searching-for-available-packages "Direct link to Searching for Available Packages")
+### Searching for Available Packages[](#searching-for-available-packages "Direct link to Searching for Available Packages")
 
 You can look up the available versions of a package by running `devbox search <package_name>`. For
 example, to see the available versions of `nodejs`, you can run `devbox search nodejs`:
@@ -36,7 +36,7 @@ Found 2+ results for "nodejs":
 Warning: Showing top 10 results and truncated versions. Use --show-all to show all.
 ```
 
-### Specifying Package Versions[​](#specifying-package-versions "Direct link to Specifying Package Versions")
+### Specifying Package Versions[](#specifying-package-versions "Direct link to Specifying Package Versions")
 
 If you do not include a version string, Devbox will default to using the latest available version of
 the package in our Nixpkg index. This is the same as adding `<pkg>@<latest>` to your devbox.json.

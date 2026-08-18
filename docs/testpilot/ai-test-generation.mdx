@@ -8,7 +8,7 @@ description: "Generate comprehensive test plans automatically from natural langu
   any tests before executing or checking them in.
 </Info>
 
-## Why Generate Tests?[​](#why-generate-tests "Direct link to Why Generate Tests?")
+## Why Generate Tests?[](#why-generate-tests "Direct link to Why Generate Tests?")
 
 Manually writing test cases can be time-consuming and may miss important scenarios. Testpilot's test
 generation capability helps by:
@@ -19,7 +19,7 @@ generation capability helps by:
 - Standardizing test structure and approach
 - Reducing the expertise required to create quality tests
 
-## Generating Your First Test[​](#generating-your-first-test "Direct link to Generating Your First Test")
+## Generating Your First Test[](#generating-your-first-test "Direct link to Generating Your First Test")
 
 To generate tests, use the `testpilot generate` command followed by a prompt that describes what you
 want to test:
@@ -58,7 +58,7 @@ For best results, include:
 - Specific features or flows you want to test
 - Any edge cases or scenarios to include
 
-## Adding Context for Better Tests[​](#adding-context-for-better-tests "Direct link to Adding Context for Better Tests")
+## Adding Context for Better Tests[](#adding-context-for-better-tests "Direct link to Adding Context for Better Tests")
 
 You can provide additional context to improve test generation quality using the `--context` flag:
 
@@ -76,7 +76,7 @@ The context files can include:
 
 You can specify multiple context files to provide more comprehensive information.
 
-## Customizing Output Location[​](#customizing-output-location "Direct link to Customizing Output Location")
+## Customizing Output Location[](#customizing-output-location "Direct link to Customizing Output Location")
 
 By default, generated tests are saved to the current directory. You can specify a different output
 directory:
@@ -85,7 +85,7 @@ directory:
 testpilot generate "Test search functionality" --outdir ./tests/search
 ```
 
-## Example: Generated Test Plan[​](#example-generated-test-plan "Direct link to Example: Generated Test Plan")
+## Example: Generated Test Plan[](#example-generated-test-plan "Direct link to Example: Generated Test Plan")
 
 Here's an example of a test plan generated from a prompt:
 
@@ -133,7 +133,7 @@ cases:
       - "Verify the user is still logged in without re-entering credentials"
 ```
 
-## Modifying Generated Tests[​](#modifying-generated-tests "Direct link to Modifying Generated Tests")
+## Modifying Generated Tests[](#modifying-generated-tests "Direct link to Modifying Generated Tests")
 
 Testpilot generates a starting point for your tests, but you should:
 
@@ -143,7 +143,7 @@ Testpilot generates a starting point for your tests, but you should:
 4. **Add assertions**: Ensure there are clear verification steps
 5. **Remove irrelevant tests**: Delete test cases that don't apply to your application
 
-## Running Generated Tests[​](#running-generated-tests "Direct link to Running Generated Tests")
+## Running Generated Tests[](#running-generated-tests "Direct link to Running Generated Tests")
 
 After reviewing and adjusting the generated tests, run them with:
 
@@ -151,7 +151,7 @@ After reviewing and adjusting the generated tests, run them with:
 testpilot test path/to/generated-test.pilot.yaml
 ```
 
-## Effective Test Generation Prompts[​](#effective-test-generation-prompts "Direct link to Effective Test Generation Prompts")
+## Effective Test Generation Prompts[](#effective-test-generation-prompts "Direct link to Effective Test Generation Prompts")
 
 For the best results, create detailed, specific prompts:
 
@@ -174,7 +174,7 @@ Test the login functionality at https://example.com including:
 - Account lockout after multiple failed attempts
 ```
 
-## Best Practices for Generated Tests[​](#best-practices-for-generated-tests "Direct link to Best Practices for Generated Tests")
+## Best Practices for Generated Tests[](#best-practices-for-generated-tests "Direct link to Best Practices for Generated Tests")
 
 1. **Be specific in your prompts**: The more detail you provide, the better the generated tests
 2. **Include application URLs**: Always specify the URL to test in your prompt

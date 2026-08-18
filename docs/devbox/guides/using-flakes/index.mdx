@@ -8,7 +8,7 @@ Devbox currently provides two ways to use Flakes to install packages in your pro
 1. You can reference a Flake hosted in Github using the `github:` reference
 2. You can reference a local Flake using the `path:` reference
 
-## What are Flakes?[​](#what-are-flakes "Direct link to What are Flakes?")
+## What are Flakes?[](#what-are-flakes "Direct link to What are Flakes?")
 
 [Flakes](https://www.jetify.com/blog/powered-by-flakes/) are a new feature in the Nix language that
 lets you package software and create development shells in a declarative, fully reproducible way.
@@ -18,7 +18,7 @@ Flakes are defined as a directory with a `flake.nix` and a `flake.lock` file. Yo
 your project using a flake reference, which describes where to find the Flake, and what version or
 revision to use
 
-## Using a Flake from Github[​](#using-a-flake-from-github "Direct link to Using a Flake from Github")
+## Using a Flake from Github[](#using-a-flake-from-github "Direct link to Using a Flake from Github")
 
 You can add a Flake hosted on Github using the following string in your packages list:
 
@@ -39,7 +39,7 @@ install the latest version of Process Compose from the `main` branch.
 github:F1bonacc1/process-compose
 ```
 
-### Installing a Flake from a specific branch or tag[​](#installing-a-flake-from-a-specific-branch-or-tag "Direct link to Installing a Flake from a specific branch or tag")
+### Installing a Flake from a specific branch or tag[](#installing-a-flake-from-a-specific-branch-or-tag "Direct link to Installing a Flake from a specific branch or tag")
 
 You can install a specific release or branch by adding it to your flake reference. The following
 example will install Process Compose version 0.40.2 from the `v0.40.2` tag.
@@ -48,7 +48,7 @@ example will install Process Compose version 0.40.2 from the `v0.40.2` tag.
 github:F1bonacc1/process-compose/v0.40.2
 ```
 
-### Installing a specific attribute or package from a Flake[​](#installing-a-specific-attribute-or-package-from-a-flake "Direct link to Installing a specific attribute or package from a Flake")
+### Installing a specific attribute or package from a Flake[](#installing-a-specific-attribute-or-package-from-a-flake "Direct link to Installing a specific attribute or package from a Flake")
 
 You can also install a specific attribute or package from a Flake by adding a `#` and the attribute
 name to the end of the package string. If you don't specify an attribute, Devbox will use `default`
@@ -62,7 +62,7 @@ install the `stable.toolchain` packages from the `fenix` package.
 github:nix-community/fenix#stable.toolchain
 ```
 
-### Using Flakes with Nixpkgs[​](#using-flakes-with-nixpkgs "Direct link to Using Flakes with Nixpkgs")
+### Using Flakes with Nixpkgs[](#using-flakes-with-nixpkgs "Direct link to Using Flakes with Nixpkgs")
 
 The Nixpkgs repo on Github also provides a Flake for installing packages. You can use the following
 flake reference to install packages from a specific Nixpkgs commit or reference:
@@ -78,7 +78,7 @@ the following string in your packages list:
 github:NixOS/nixpkgs/nixos-20.09#hello
 ```
 
-## Installing Additional Outputs from a Flake[​](#installing-additional-outputs-from-a-flake "Direct link to Installing Additional Outputs from a Flake")
+## Installing Additional Outputs from a Flake[](#installing-additional-outputs-from-a-flake "Direct link to Installing Additional Outputs from a Flake")
 
 Some packages provide additional outputs that are not installed by default. For example, the
 `libcap` package provides a `dev` output that contains development headers and libraries, or the
@@ -92,7 +92,7 @@ and `dev` outputs of the `libcap` package:
 github:nixos/nixpkgs#libcap^out,dev
 ```
 
-## Using a Local Flake[​](#using-a-local-flake "Direct link to Using a Local Flake")
+## Using a Local Flake[](#using-a-local-flake "Direct link to Using a Local Flake")
 
 You can also use a local Flake using the `path` attribute in your package list. Using a local flake
 can be helpful if you want to install your custom packages with Nix, or if you need to modify
@@ -112,7 +112,7 @@ attribute.
 path:./my-flake#my-package
 ```
 
-## Caching Flakes with the Jetify Cache[​](#caching-flakes-with-the-jetify-cache "Direct link to Caching Flakes with the Jetify Cache")
+## Caching Flakes with the Jetify Cache[](#caching-flakes-with-the-jetify-cache "Direct link to Caching Flakes with the Jetify Cache")
 
 Because flakes are not automatically built and cached by Nix, you may experience slower build times
 when using flakes in your Devbox project. To speed up your builds, you can use the
@@ -131,7 +131,7 @@ project root:
 devbox cache upload
 ```
 
-### Examples[​](#examples "Direct link to Examples")
+### Examples[](#examples "Direct link to Examples")
 
 For more examples of using Nix Flakes with Devbox, check out the examples in our Devbox Repo:
 

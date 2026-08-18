@@ -4,7 +4,7 @@ sidebarTitle: "MCP Integration"
 description: "Extend Testpilot with MCP servers. Connect to internal APIs, custom scripts, and specialized tools to enhance testing capabilities."
 ---
 
-## Adding a Server[​](#adding-a-server "Direct link to Adding a Server")
+## Adding a Server[](#adding-a-server "Direct link to Adding a Server")
 
 Use the `testpilot mcp add` command to register an MCP server for the current Git repository or
 directory. To add a local server, pass the command that starts the server:
@@ -41,7 +41,7 @@ expands environment variables from the config file before connecting to a server
 
 See the [Environment Variables](#environment-variables) section for details.
 
-## Configuration File[​](#configuration-file "Direct link to Configuration File")
+## Configuration File[](#configuration-file "Direct link to Configuration File")
 
 MCP server configurations are stored in a `mcp.json` file that follows a schema similar to Claude
 Code and other agents. The file location depends on whether you're running Testpilot in a Git
@@ -57,7 +57,7 @@ repository:
 You should commit the `.testpilot` directory to share MCP server configurations with your team and
 use them in CI.
 
-### Local Servers[​](#local-servers "Direct link to Local Servers")
+### Local Servers[](#local-servers "Direct link to Local Servers")
 
 Local servers are commands that Testpilot starts as separate processes. Testpilot communicates with
 these servers through standard input/output.
@@ -79,7 +79,7 @@ these servers through standard input/output.
 If the `command` field contains no path separators ('/'), Testpilot searches for the command in your
 `$PATH`. Otherwise, Testpilot launches the command directly from the specified path.
 
-### Remote Servers[​](#remote-servers "Direct link to Remote Servers")
+### Remote Servers[](#remote-servers "Direct link to Remote Servers")
 
 Remote servers communicate with Testpilot over HTTPS.
 
@@ -101,7 +101,7 @@ non-interactive environments like CI/CD, set credentials in HTTP headers by refe
 variables in the `mcp.json` file. The example above sets the `Authorization` header to the value of
 the `API_KEY` environment variable.
 
-### Environment Variables[​](#environment-variables "Direct link to Environment Variables")
+### Environment Variables[](#environment-variables "Direct link to Environment Variables")
 
 Testpilot expands environment variables in the `command`, `args`, `env`, `url`, and `headers` fields
 before connecting to a server. Use `$VAR` or `${VAR}` to reference environment variables.

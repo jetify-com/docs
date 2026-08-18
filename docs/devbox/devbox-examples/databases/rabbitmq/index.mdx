@@ -6,7 +6,7 @@ description:
   Plugin](https://github.com/jetify-com/devbox-plugins/tree/main/rabbitmq)."
 ---
 
-## Adding RabbitMQ to your shell[​](#adding-rabbitmq-to-your-shell "Direct link to Adding RabbitMQ to your shell")
+## Adding RabbitMQ to your shell[](#adding-rabbitmq-to-your-shell "Direct link to Adding RabbitMQ to your shell")
 
 You can start by adding the RabbitMQ server to your project by running `devbox add rabbitmq-server`.
 
@@ -26,7 +26,7 @@ You can then add the RabbitMQ Plugin to your devbox.json by adding it to your `i
 
 Adding these packages and the plugin will configure Devbox for working with RabbitMQ.
 
-## Starting the RabbitMQ Service[​](#starting-the-rabbitmq-service "Direct link to Starting the RabbitMQ Service")
+## Starting the RabbitMQ Service[](#starting-the-rabbitmq-service "Direct link to Starting the RabbitMQ Service")
 
 The RabbitMQ plugin will automatically create a service for you that can be run with
 `devbox services up`. The process-compose.yaml for this service is shown below:
@@ -56,7 +56,7 @@ If you want to create your own version of the RabbitMQ service, you can create a
 process-compose.yaml in your project's root, and define a new process named `rabbitmq`. For more
 details, see the [process-compose documentation](https://f1bonacc1.github.io/process-compose/)
 
-## Environment Variables[​](#environment-variables "Direct link to Environment Variables")
+## Environment Variables[](#environment-variables "Direct link to Environment Variables")
 
 The plugin will create the following environment variables:
 
@@ -84,7 +84,7 @@ You can override the default values of these variables using the `env` section o
 file. For a full list of environment variables used by RabbitMQ, see the
 [RabbitMQ Configuration Docs](https://www.rabbitmq.com/docs/configure#customise-environment).
 
-## Files[​](#files "Direct link to Files")
+## Files[](#files "Direct link to Files")
 
 The plugin will also create a default
 [`rabbitmq.conf`](https://github.com/jetify-com/devbox-plugins/blob/main/rabbitmq/config/rabbitmq.conf)

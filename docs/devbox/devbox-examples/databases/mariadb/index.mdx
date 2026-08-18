@@ -8,7 +8,7 @@ description:
 
 [**Example Repo**](https://github.com/jetify-com/devbox/tree/main/examples/databases/mariadb)
 
-## Adding MariaDB to your Shell[​](#adding-mariadb-to-your-shell "Direct link to Adding MariaDB to your Shell")
+## Adding MariaDB to your Shell[](#adding-mariadb-to-your-shell "Direct link to Adding MariaDB to your Shell")
 
 `devbox add mariadb`, or in your `devbox.json` add
 
@@ -30,18 +30,18 @@ This will install the latest version of MariaDB. You can find other installable 
 by running `devbox search mariadb`. You can also view the available versions on
 [Nixhub](https://www.nixhub.io/packages/mariadb)
 
-## MariaDB Plugin Support[​](#mariadb-plugin-support "Direct link to MariaDB Plugin Support")
+## MariaDB Plugin Support[](#mariadb-plugin-support "Direct link to MariaDB Plugin Support")
 
 Devbox will automatically create the following configuration when you run `devbox add mariadb`. You
 can view the full configuration by running `devbox info mariadb`
 
-### Services[​](#services "Direct link to Services")
+### Services[](#services "Direct link to Services")
 
 - mariadb
 
 You can use `devbox services up|stop mariadb` to start or stop the MariaDB Server.
 
-### Environment Variables[​](#environment-variables "Direct link to Environment Variables")
+### Environment Variables[](#environment-variables "Direct link to Environment Variables")
 
 ```bash
 MYSQL_BASEDIR=.devbox/nix/profile/default
@@ -51,7 +51,7 @@ MYSQL_UNIX_PORT=./.devbox/virtenv/mariadb/run/mysql.sock
 MYSQL_PID_FILE=./.devbox/mariadb/run/mysql.pid
 ```
 
-### Files[​](#files "Direct link to Files")
+### Files[](#files "Direct link to Files")
 
 The plugin will also create the following helper files in your project's `.devbox/virtenv` folder:
 
@@ -61,7 +61,7 @@ The plugin will also create the following helper files in your project's `.devbo
 
 These files are used to setup your database and service, and should not be modified
 
-### Notes[​](#notes "Direct link to Notes")
+### Notes[](#notes "Direct link to Notes")
 
 - This plugin wraps mysqld and mysql_install_db to work in your local project. For more information,
   see the `flake.nix` created in your `.devbox/virtenv/mariadb` folder.
@@ -78,7 +78,7 @@ These files are used to setup your database and service, and should not be modif
 }
 ```
 
-### Disabling the MariaDB Plugin[​](#disabling-the-mariadb-plugin "Direct link to Disabling the MariaDB Plugin")
+### Disabling the MariaDB Plugin[](#disabling-the-mariadb-plugin "Direct link to Disabling the MariaDB Plugin")
 
 You can disable the MariaDB plugin by running `devbox add mariadb --disable-plugin`, or by setting
 the `disable_plugin` field in your `devbox.json`:

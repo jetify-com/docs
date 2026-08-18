@@ -8,7 +8,7 @@ description:
 
 Scripts will run after your packages finish installing, and after your `init_hook` completes.
 
-## Configuring scripts[​](#configuring-scripts "Direct link to Configuring scripts")
+## Configuring scripts[](#configuring-scripts "Direct link to Configuring scripts")
 
 Scripts can be added in your `devbox.json`. Scripts require a unique name, and a command or list of
 commands to run:
@@ -26,7 +26,7 @@ commands to run:
 }
 ```
 
-## Running your scripts[​](#running-your-scripts "Direct link to Running your scripts")
+## Running your scripts[](#running-your-scripts "Direct link to Running your scripts")
 
 To run a script, use `devbox run <script_name>`. This will start your shell, run your `init_hook`,
 and then run the script:
@@ -49,7 +49,7 @@ Again
 Your devbox shell will exit once the last line of your script has finished running, or when you
 interrupt the script with CTRL-C (or a SIGINT signal).
 
-## Running a One-off Command[​](#running-a-one-off-command "Direct link to Running a One-off Command")
+## Running a One-off Command[](#running-a-one-off-command "Direct link to Running a One-off Command")
 
 You can use `devbox run` to run any command in your Devbox shell, even if you have not defined it as
 a script. For example, you can run the command below to print "Hello World" in your Devbox shell:
@@ -72,7 +72,7 @@ example:
 devbox run -q lsof -i :80
 ```
 
-## Run Scripts with Custom Environment Variables[​](#run-scripts-with-custom-environment-variables "Direct link to Run Scripts with Custom Environment Variables")
+## Run Scripts with Custom Environment Variables[](#run-scripts-with-custom-environment-variables "Direct link to Run Scripts with Custom Environment Variables")
 
 You can use the `--env` flag to set custom environment variables in your Devbox shell. For example,
 the following command will set the `MY_VAR` environment variable to `my_value` when running the
@@ -90,7 +90,7 @@ current directory:
 devbox run --env-file .env.devbox echo $MY_VAR
 ```
 
-## Tips on using Scripts[​](#tips-on-using-scripts "Direct link to Tips on using Scripts")
+## Tips on using Scripts[](#tips-on-using-scripts "Direct link to Tips on using Scripts")
 
 1. Since `init_hook` runs every time you start your shell, you should primarily use it for setting
    environment variables and aliases. For longer running tasks like database setup, you can create

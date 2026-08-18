@@ -7,9 +7,9 @@ description: "Set up Testpilot in GitLab pipelines. Install the component, confi
 You can check out an [example repo](https://gitlab.com/jetify-com/gitlab-components-example) with
 our Gitlab integration for more details.
 
-## Getting Started[​](#getting-started "Direct link to Getting Started")
+## Getting Started[](#getting-started "Direct link to Getting Started")
 
-### Prerequisites[​](#prerequisites "Direct link to Prerequisites")
+### Prerequisites[](#prerequisites "Direct link to Prerequisites")
 
 Before you begin, make sure you have:
 
@@ -17,7 +17,7 @@ Before you begin, make sure you have:
 - At least one Testpilot test file (`.pilot.yaml`) in your repository
 - Access to GitLab runners (SaaS or self-hosted)
 
-### Step 1: Create Your First Pipeline[​](#step-1-create-your-first-pipeline "Direct link to Step 1: Create Your First Pipeline")
+### Step 1: Create Your First Pipeline[](#step-1-create-your-first-pipeline "Direct link to Step 1: Create Your First Pipeline")
 
 Let's start by creating a simple GitLab CI pipeline that installs Testpilot and runs a test. Create
 or edit your `.gitlab-ci.yml` file in your project root:
@@ -50,7 +50,7 @@ run-my-tests:
     expire_in: 1 week
 ```
 
-### Step 2: Commit and Run[​](#step-2-commit-and-run "Direct link to Step 2: Commit and Run")
+### Step 2: Commit and Run[](#step-2-commit-and-run "Direct link to Step 2: Commit and Run")
 
 Now that you have your pipeline defined, let's run it:
 
@@ -64,7 +64,7 @@ You should see two jobs:
 - `testpilot-install-linux-amd64` - Downloads and sets up Testpilot
 - `run-my-tests` - Runs your Testpilot tests
 
-### Step 3: View your Artifacts[​](#step-3-view-your-artifacts "Direct link to Step 3: View your Artifacts")
+### Step 3: View your Artifacts[](#step-3-view-your-artifacts "Direct link to Step 3: View your Artifacts")
 
 The `artifacts` section of the job above will preserve a static report of your Testpilot tests,
 including images and videos. You can view it by browsing to the `Artifacts` section of your Gitlab
@@ -72,7 +72,7 @@ project.
 
 Testpilot also generates a JUnit report that can be directly reported to your merge requests
 
-### Step 4: Understanding What Happened[​](#step-4-understanding-what-happened "Direct link to Step 4: Understanding What Happened")
+### Step 4: Understanding What Happened[](#step-4-understanding-what-happened "Direct link to Step 4: Understanding What Happened")
 
 The Testpilot component automatically:
 
@@ -82,12 +82,12 @@ The Testpilot component automatically:
 - Cached everything for faster future runs
 - Made Testpilot available to your test job
 
-## Platform-Specific Setup[​](#platform-specific-setup "Direct link to Platform-Specific Setup")
+## Platform-Specific Setup[](#platform-specific-setup "Direct link to Platform-Specific Setup")
 
 Testpilot supports running your tests on Linux and macOS runners. You can easily configure your
 pipeline to handle both platforms:
 
-### Setting Up for Linux (Default)[​](#setting-up-for-linux-default "Direct link to Setting Up for Linux (Default)")
+### Setting Up for Linux (Default)[](#setting-up-for-linux-default "Direct link to Setting Up for Linux (Default)")
 
 The component works out-of-the-box with GitLab's standard Linux runners. No additional configuration
 needed!
@@ -109,7 +109,7 @@ run-tests:
     - ./bin/testpilot test your_test.pilot.yaml
 ```
 
-### Setting Up for macOS[​](#setting-up-for-macos "Direct link to Setting Up for macOS")
+### Setting Up for macOS[](#setting-up-for-macos "Direct link to Setting Up for macOS")
 
 Since macOS runners can't (currently) run Docker Images directly, they require a slightly different
 setup. Here's how to configure your pipeline to use GitLab's SaaS macOS runners:
@@ -148,7 +148,7 @@ run-tests-macos:
     - ./bin/testpilot test your_test.pilot.yaml # Replace with your test file
 ```
 
-### Setting up Custom Runners[​](#setting-up-custom-runners "Direct link to Setting up Custom Runners")
+### Setting up Custom Runners[](#setting-up-custom-runners "Direct link to Setting up Custom Runners")
 
 If you're using self-hosted runners, you can configure Testpilot to run on them using a
 configuration like the following
@@ -179,7 +179,7 @@ test-arm:
     - ./bin/testpilot test tests/
 ```
 
-## Multi-Platform Testing[​](#multi-platform-testing "Direct link to Multi-Platform Testing")
+## Multi-Platform Testing[](#multi-platform-testing "Direct link to Multi-Platform Testing")
 
 Want to test on both Linux and macOS? Here's how:
 
@@ -221,7 +221,7 @@ test-macos:
     - ./bin/testpilot test tests/
 ```
 
-## Sharding your Tests and Running in Parallel[​](#sharding-your-tests-and-running-in-parallel "Direct link to Sharding your Tests and Running in Parallel")
+## Sharding your Tests and Running in Parallel[](#sharding-your-tests-and-running-in-parallel "Direct link to Sharding your Tests and Running in Parallel")
 
 Testpilot can shard your test files across multiple runners using the `--shard` flag, which is
 useful for parallelizing and speeding up your test runs. Note that after sharding and running your
@@ -274,9 +274,9 @@ testpilot_merge:
     expire_in: 1 week
 ```
 
-## Understanding the Component[​](#understanding-the-component "Direct link to Understanding the Component")
+## Understanding the Component[](#understanding-the-component "Direct link to Understanding the Component")
 
-### Behind the Scenes[​](#behind-the-scenes "Direct link to Behind the Scenes")
+### Behind the Scenes[](#behind-the-scenes "Direct link to Behind the Scenes")
 
 When you include the Testpilot component, it creates a job that:
 
@@ -286,7 +286,7 @@ When you include the Testpilot component, it creates a job that:
 4. **Caches everything** so future pipeline runs are faster
 5. **Shares the installation** with your test jobs via GitLab artifacts
 
-### Component Configuration Options[​](#component-configuration-options "Direct link to Component Configuration Options")
+### Component Configuration Options[](#component-configuration-options "Direct link to Component Configuration Options")
 
 The component accepts these parameters:
 
@@ -297,9 +297,9 @@ The component accepts these parameters:
 | `runner-extends` | No       | -             | Custom runner configuration         | `.macos_saas_runners`  |
 | `xdg_cache_home` | No       | `.cache`      | Cache directory location            | `.custom_cache`        |
 
-## Caching and Performance[​](#caching-and-performance "Direct link to Caching and Performance")
+## Caching and Performance[](#caching-and-performance "Direct link to Caching and Performance")
 
-### Caching Strategy[​](#caching-strategy "Direct link to Caching Strategy")
+### Caching Strategy[](#caching-strategy "Direct link to Caching Strategy")
 
 The component automatically caches:
 
@@ -308,7 +308,7 @@ The component automatically caches:
 
 This means the second time your pipeline runs, Testpilot installation will be much faster!
 
-### Custom Cache Directory[​](#custom-cache-directory "Direct link to Custom Cache Directory")
+### Custom Cache Directory[](#custom-cache-directory "Direct link to Custom Cache Directory")
 
 If you need to change where files are cached:
 
@@ -326,7 +326,7 @@ run-tests:
     - ./bin/testpilot test tests/
 ```
 
-## Best Practices Summary[​](#best-practices-summary "Direct link to Best Practices Summary")
+## Best Practices Summary[](#best-practices-summary "Direct link to Best Practices Summary")
 
 ✅ **Do:**
 

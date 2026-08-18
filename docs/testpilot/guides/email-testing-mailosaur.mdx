@@ -3,7 +3,7 @@ title: "Email Testing with Mailosaur"
 description: "Test email registration and verification flows with Mailosaur. Generate email addresses, retrieve OTP codes, and verify email content."
 ---
 
-## How It Works[​](#how-it-works "Direct link to How It Works")
+## How It Works[](#how-it-works "Direct link to How It Works")
 
 When your tests need an email address, Testpilot can:
 
@@ -12,15 +12,15 @@ When your tests need an email address, Testpilot can:
 3. Access the inbox to retrieve verification codes, magic links, or other information
 4. Complete the authentication or verification flow automatically
 
-## Setup[​](#setup "Direct link to Setup")
+## Setup[](#setup "Direct link to Setup")
 
-### 1. Create a Mailosaur Account[​](#1-create-a-mailosaur-account "Direct link to 1. Create a Mailosaur Account")
+### 1. Create a Mailosaur Account[](#1-create-a-mailosaur-account "Direct link to 1. Create a Mailosaur Account")
 
 If you don't already have one, [sign up for a Mailosaur account](https://mailosaur.com/sign-up/) and
 retrieve your API credentials. You will need a Mailosaur API Key and Server ID to configure
 Testpilot.
 
-### 3. Set Environment Variables[​](#3-set-environment-variables "Direct link to 3. Set Environment Variables")
+### 3. Set Environment Variables[](#3-set-environment-variables "Direct link to 3. Set Environment Variables")
 
 Configure Testpilot to use your Mailosaur account by setting these environment variables:
 
@@ -31,13 +31,13 @@ export MAILOSAUR_SERVER_ID=your_server_id
 
 In CI environments, add these to your secure environment variables.
 
-## Using Generated Emails in Tests[​](#using-generated-emails-in-tests "Direct link to Using Generated Emails in Tests")
+## Using Generated Emails in Tests[](#using-generated-emails-in-tests "Direct link to Using Generated Emails in Tests")
 
 Once configured, Testpilot will automatically handle email generation. You don't need to explicitly
 specify email addresses in your test scenarios - Testpilot will generate and use them as needed. For
 example, you can test a signup flow using a unique, randomly generated email as shown below:
 
-### Example Test Scenario[​](#example-test-scenario "Direct link to Example Test Scenario")
+### Example Test Scenario[](#example-test-scenario "Direct link to Example Test Scenario")
 
 ```yaml
 cases:

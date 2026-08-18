@@ -7,7 +7,7 @@ description:
 
 [**Example Repo**](https://github.com/jetify-com/devbox/tree/main/examples/development/ruby)
 
-## Adding Ruby to your shell[​](#adding-ruby-to-your-shell "Direct link to Adding Ruby to your shell")
+## Adding Ruby to your shell[](#adding-ruby-to-your-shell "Direct link to Adding Ruby to your shell")
 
 Run `devbox add ruby@3.1 bundler`, or add the following to your `devbox.json`
 
@@ -22,12 +22,12 @@ This will install Ruby 3.1 to your shell. You can find other installable version
 `devbox search ruby`. You can also view the available versions on
 [Nixhub](https://www.nixhub.io/packages/ruby)
 
-## Ruby Plugin Support[​](#ruby-plugin-support "Direct link to Ruby Plugin Support")
+## Ruby Plugin Support[](#ruby-plugin-support "Direct link to Ruby Plugin Support")
 
 Devbox will automatically create the following configuration when you install Ruby with
 `devbox add`.
 
-### Environment Variables[​](#environment-variables "Direct link to Environment Variables")
+### Environment Variables[](#environment-variables "Direct link to Environment Variables")
 
 These environment variables configure Gem to install your gems locally, and set your Gem Home to a
 local folder
@@ -39,7 +39,7 @@ GEM_HOME={PROJECT_DIR}/.devbox/virtenv/ruby
 PATH={PROJECT_DIR}/.devbox/virtenv/ruby/bin:$PATH
 ```
 
-### Disabling the Ruby Plugin[​](#disabling-the-ruby-plugin "Direct link to Disabling the Ruby Plugin")
+### Disabling the Ruby Plugin[](#disabling-the-ruby-plugin "Direct link to Disabling the Ruby Plugin")
 
 You can disable the Ruby plugin by running `devbox add ruby --disable-plugin`, or by setting the
 `disable_plugin` field in your `devbox.json`:
@@ -58,7 +58,7 @@ You can disable the Ruby plugin by running `devbox add ruby --disable-plugin`, o
 }
 ```
 
-## Bundler[​](#bundler "Direct link to Bundler")
+## Bundler[](#bundler "Direct link to Bundler")
 
 In case you are using bundler to install gems, bundler config file can still be used to pass configs
 and flags to install gems.
