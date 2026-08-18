@@ -2,7 +2,7 @@
 title: "Setting Up Your Deployment"
 ---
 
-## Configuring your Project[​](#configuring-your-project "Direct link to Configuring your Project")
+## Configuring your Project[](#configuring-your-project "Direct link to Configuring your Project")
 
 Deploying a project with Jetify Cloud requires the following:
 
@@ -14,7 +14,7 @@ Deploying a project with Jetify Cloud requires the following:
    running container, so you will need to ensure that your service is listening to that port. We
    also recommend setting your service host to `0.0.0.0`.
 
-### Deploying with a devbox.json[​](#deploying-with-a-devboxjson "Direct link to Deploying with a devbox.json")
+### Deploying with a devbox.json[](#deploying-with-a-devboxjson "Direct link to Deploying with a devbox.json")
 
 Jetify Cloud can use your `devbox.json` to generate a Docker container that will install your
 project dependencies and run your projects. In addition to installing your packages, Jetify will
@@ -55,13 +55,13 @@ and `build` scripts (in that order), and the use `start` as the entrypoint to th
 
 You can preview how Jetify will run the project using `devbox generate dockerfile --for prod`
 
-### Deploying with a Custom Dockerfile[​](#deploying-with-a-custom-dockerfile "Direct link to Deploying with a Custom Dockerfile")
+### Deploying with a Custom Dockerfile[](#deploying-with-a-custom-dockerfile "Direct link to Deploying with a Custom Dockerfile")
 
 If your repo contains a Dockerfile, Jetify Cloud will use that Dockerfile to deploy your service
 (even if the project also contains a devbox.json). Your Dockerfile should define an entrypoint that
 Jetify can run upon deploying, as well as listen on port 8080.
 
-## Connecting your Repo[​](#connecting-your-repo "Direct link to Connecting your Repo")
+## Connecting your Repo[](#connecting-your-repo "Direct link to Connecting your Repo")
 
 Jetify requires you to connect a Github repo in order to deploy your service. To access private
 repositories, you will need to install the Devbox Cloud Github app in your repository:
@@ -76,7 +76,7 @@ repositories, you will need to install the Devbox Cloud Github app in your repos
 
 ![Select the Repo for your Jetify Project](./select-repository-for-project.png)
 
-## Choosing an Instance Size[​](#choosing-an-instance-size "Direct link to Choosing an Instance Size")
+## Choosing an Instance Size[](#choosing-an-instance-size "Direct link to Choosing an Instance Size")
 
 Jetify will default your deployment to the smallest instance size (0.1 CPU + 512MB RAM). To choose a
 different size:
@@ -87,7 +87,7 @@ different size:
 
 Changes to your instance size will take effect on the next deployment.
 
-## Deleting your Project[​](#deleting-your-project "Direct link to Deleting your Project")
+## Deleting your Project[](#deleting-your-project "Direct link to Deleting your Project")
 
 If you no longer want to deploy your project with Jetify Deploys, you can disable deployments in the
 Settings tab of your project.

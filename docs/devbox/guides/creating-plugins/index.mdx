@@ -7,7 +7,7 @@ description:
   isolation."
 ---
 
-## Getting Started[​](#getting-started "Direct link to Getting Started")
+## Getting Started[](#getting-started "Direct link to Getting Started")
 
 Before writing a plugin, we recommend reading the
 [User Documentation](https://www.jetify.com/docs/devbox/guides/plugins/) on plugins, as well as
@@ -25,7 +25,7 @@ Before contributing, please consult our
 [Code of Conduct](https://github.com/jetify-com/devbox/blob/main/CODE_OF_CONDUCT.md) for details on
 how to contribute to Devbox.
 
-## Creating a Plugin[​](#creating-a-plugin "Direct link to Creating a Plugin")
+## Creating a Plugin[](#creating-a-plugin "Direct link to Creating a Plugin")
 
 We recommend organizing your plugin with the following directory structure, where the top-level
 folder matches the name of your plugin:
@@ -50,15 +50,15 @@ my-plugin/
   well as the process-compose.yaml for defining services
 - **test/** -- This directory contains an example project for testing your plugin
 
-## Plugin Design[​](#plugin-design "Direct link to Plugin Design")
+## Plugin Design[](#plugin-design "Direct link to Plugin Design")
 
-### Plugin Lifecycle[​](#plugin-lifecycle "Direct link to Plugin Lifecycle")
+### Plugin Lifecycle[](#plugin-lifecycle "Direct link to Plugin Lifecycle")
 
 Plugins are activated whenever a developer runs `devbox shell`, runs a script with `devbox run`, or
 starts a service using `devbox services start|restart`. The lifecycle of a devbox shell with plugins
 works as follows:
 
-### Plugin.json Schema[​](#pluginjson-schema "Direct link to Plugin.json Schema")
+### Plugin.json Schema[](#pluginjson-schema "Direct link to Plugin.json Schema")
 
 Plugins are defined as Go JSON Template files, using the following schema:
 
@@ -90,7 +90,7 @@ Plugins are defined as Go JSON Template files, using the following schema:
 
 A plugin can define services by adding a `process-compose.yaml` file in its `create_files` stanza.
 
-### Template Placeholders[​](#template-placeholders "Direct link to Template Placeholders")
+### Template Placeholders[](#template-placeholders "Direct link to Template Placeholders")
 
 Devbox's Plugin System provides a few special placeholders that should be used when specifying paths
 for env variables and helper files:
@@ -110,26 +110,26 @@ for env variables and helper files:
   directory should be considered managed by Devbox, and may be recreated or modified after the
   initial installation.
 
-### Fields[​](#fields "Direct link to Fields")
+### Fields[](#fields "Direct link to Fields")
 
-#### `name` _string_[​](#name-string "Direct link to name-string")
+#### `name` _string_[](#name-string "Direct link to name-string")
 
 The name of your plugin. This is used to identify your plugin when a user runs `devbox info`. If
 `match` is not set, the plugin will automatically activate when a package is added to a devbox.json
 project that matches `name`.
 
-#### `version` _string_[​](#version-string "Direct link to version-string")
+#### `version` _string_[](#version-string "Direct link to version-string")
 
 The version of your plugin. You should start your version at 0.0.1 and bump it whenever you merge an
 update to the plugin.
 
-#### `description` _string_[​](#description-string "Direct link to description-string")
+#### `description` _string_[](#description-string "Direct link to description-string")
 
 Special usage instructions or notes to display when your plugin activates or when a user runs
 `devbox info`. You do not need to document variables, helper files, or services, since these are
 automatically printed when a user runs `devbox info`.
 
-#### `packages` _string\[] | object_[​](#packages-string--object "Direct link to packages-string--object")
+#### `packages` _string\[] | object_[](#packages-string--object "Direct link to packages-string--object")
 
 A list of packages that the plugin will install when activated or included in a package. This
 section follows the same format as [`packages`](/docs/devbox/configuration/#packages) section in a
@@ -139,13 +139,13 @@ Packages installed by a plugin can be overridden if a user installs a different 
 package in their `devbox.json` config. For example, if a plugin installs `python@3.10`, and a user's
 devbox.json installs `python@3.11`, the project will use `python@3.11`.
 
-#### `env` _object_[​](#env-object "Direct link to env-object")
+#### `env` _object_[](#env-object "Direct link to env-object")
 
 A map of `"key" : "value"` pairs used to set environment variables in `devbox shell` when the plugin
 is activated. These variables will be printed when a user runs `devbox info`, and can be overridden
 by a user's `devbox.json`.
 
-#### `create_files` _object_[​](#create_files-object "Direct link to create_files-object")
+#### `create_files` _object_[](#create_files-object "Direct link to create_files-object")
 
 A map of `"destination":"source"` pairs that can be used to create or copy files into the user's
 devbox directory when the plugin is activated. For example:
@@ -161,7 +161,7 @@ project directory.
 
 You should use this to copy starter config files or templates needed to run the plugin's package.
 
-#### `shell.init_hook` _string | string\[]_[​](#shellinit_hook-string--string "Direct link to shellinit_hook-string--string")
+#### `shell.init_hook` _string | string\[]_[](#shellinit_hook-string--string "Direct link to shellinit_hook-string--string")
 
 A single `bash` command or list of `bash` commands that should run before the user's shell is
 initialized.
@@ -169,7 +169,7 @@ initialized.
 This will run every time a shell is started, so you should avoid any resource heavy or long running
 processes in this step.
 
-#### `shell.scripts` _object_[​](#shellscripts-object "Direct link to shellscripts-object")
+#### `shell.scripts` _object_[](#shellscripts-object "Direct link to shellscripts-object")
 
 [Scripts](/docs/devbox/guides/scripts/) are commands that are executed in your Devbox shell using
 `devbox run <script_name>`. They can be used to start up background process (like databases or
@@ -204,7 +204,7 @@ Scripts defined in a plugin will be overridden if a user's `devbox.json` defines
 same name. For example, if both the plugin and the devbox.json that includes it defined a
 `print_once` script, the version in the user's `devbox.json` will take precedence in the shell.
 
-#### `include` _string\[]_[​](#include-string "Direct link to include-string")
+#### `include` _string\[]_[](#include-string "Direct link to include-string")
 
 Include can be used to explicitly add extra configuration from
 [plugins](/docs/devbox/guides/plugins/) to your Devbox project. Plugins are parsed and merged in the
@@ -227,7 +227,7 @@ your setting will take precedence.
 }
 ```
 
-### Adding Services[​](#adding-services "Direct link to Adding Services")
+### Adding Services[](#adding-services "Direct link to Adding Services")
 
 Devbox uses [Process Compose](https://github.com/F1bonacc1/process-compose) to run services and
 background processes.
@@ -240,7 +240,7 @@ See the process compose [docs](https://github.com/F1bonacc1/process-compose) for
 write define services in `process-compose.yaml`. You can also check the plugins in this directory
 for examples on how to write services.
 
-## Testing your Plugin[​](#testing-your-plugin "Direct link to Testing your Plugin")
+## Testing your Plugin[](#testing-your-plugin "Direct link to Testing your Plugin")
 
 Testing plugins can be done using an example Devbox project. Follow the steps below to create a new
 test project
@@ -253,7 +253,7 @@ test project
 5. If you are looking for sample projects to test your plugin with, check out our
    [examples](https://github.com/jetify-com/devbox/tree/main/examples).
 
-## Example: MongoDB[​](#example-mongodb "Direct link to Example: MongoDB")
+## Example: MongoDB[](#example-mongodb "Direct link to Example: MongoDB")
 
 The plugin.json below installs MongoDB + the Mongo shell, and sets the environment variables and
 config needed to run MongoDB in Devbox.
@@ -276,7 +276,7 @@ config needed to run MongoDB in Devbox.
 }
 ```
 
-## Tips for Writing Plugins[​](#tips-for-writing-plugins "Direct link to Tips for Writing Plugins")
+## Tips for Writing Plugins[](#tips-for-writing-plugins "Direct link to Tips for Writing Plugins")
 
 - Only add plugins for packages that require configuration to work with Devbox.
 - Plugins should try to use the same configuration conventions (environment variables, configuration

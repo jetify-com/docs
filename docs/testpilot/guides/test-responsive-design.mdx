@@ -4,7 +4,7 @@ sidebarTitle: "Testing Responsive Design"
 description: "Ensure your site works across all screen sizes. Define and test multiple viewport dimensions for desktop, tablet, and mobile devices."
 ---
 
-## Why Configure Viewports?[​](#why-configure-viewports "Direct link to Why Configure Viewports?")
+## Why Configure Viewports?[](#why-configure-viewports "Direct link to Why Configure Viewports?")
 
 Configuring viewports allows you to:
 
@@ -13,7 +13,7 @@ Configuring viewports allows you to:
 - Ensure your application is usable on various devices
 - Catch layout issues that only appear at specific dimensions
 
-## Configuring Viewports in Your Pilot File[​](#configuring-viewports-in-your-pilot-file "Direct link to Configuring Viewports in Your Pilot File")
+## Configuring Viewports in Your Pilot File[](#configuring-viewports-in-your-pilot-file "Direct link to Configuring Viewports in Your Pilot File")
 
 You can define viewports at the test case level using the `viewports` field. Here's how to set it
 up:
@@ -42,7 +42,7 @@ Each viewport configuration consists of:
 - `name`: A descriptive name for the viewport (e.g., "Desktop", "Tablet", "Mobile")
 - `size`: An array of two integers representing width and height in pixels
 
-## How Testpilot Uses Viewports[​](#how-testpilot-uses-viewports "Direct link to How Testpilot Uses Viewports")
+## How Testpilot Uses Viewports[](#how-testpilot-uses-viewports "Direct link to How Testpilot Uses Viewports")
 
 When you define multiple viewports for a test case, Testpilot will:
 
@@ -51,11 +51,11 @@ When you define multiple viewports for a test case, Testpilot will:
 3. Take screenshots and generate reports that show how your site appears at each size
 4. Identify any issues specific to particular screen sizes
 
-## Common Viewport Sizes[​](#common-viewport-sizes "Direct link to Common Viewport Sizes")
+## Common Viewport Sizes[](#common-viewport-sizes "Direct link to Common Viewport Sizes")
 
 Here are some commonly used viewport sizes for different device categories:
 
-### Desktop[​](#desktop "Direct link to Desktop")
+### Desktop[](#desktop "Direct link to Desktop")
 
 ```yaml
 viewports:
@@ -65,7 +65,7 @@ viewports:
     size: [1366, 768]
 ```
 
-### Tablet[​](#tablet "Direct link to Tablet")
+### Tablet[](#tablet "Direct link to Tablet")
 
 ```yaml
 viewports:
@@ -75,7 +75,7 @@ viewports:
     size: [768, 1024]
 ```
 
-### Mobile[​](#mobile "Direct link to Mobile")
+### Mobile[](#mobile "Direct link to Mobile")
 
 ```yaml
 viewports:

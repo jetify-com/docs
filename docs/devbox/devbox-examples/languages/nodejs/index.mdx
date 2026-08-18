@@ -8,7 +8,7 @@ description:
 
 [**Example Repo**](https://github.com/jetify-com/devbox/tree/main/examples/development/nodejs)
 
-## Adding NodeJS to your Shell[​](#adding-nodejs-to-your-shell "Direct link to Adding NodeJS to your Shell")
+## Adding NodeJS to your Shell[](#adding-nodejs-to-your-shell "Direct link to Adding NodeJS to your Shell")
 
 `devbox add nodejs`, or in your `devbox.json`:
 
@@ -22,7 +22,7 @@ This will install NodeJS 18, and comes bundled with `npm`. You can find other in
 of NodeJS by running `devbox search nodejs`. You can also view the available versions on
 [Nixhub](https://www.nixhub.io/packages/nodejs)
 
-## Adding Yarn, NPM, or pnpm as your Node Package Manager[​](#adding-yarn-npm-or-pnpm-as-your-node-package-manager "Direct link to Adding Yarn, NPM, or pnpm as your Node Package Manager")
+## Adding Yarn, NPM, or pnpm as your Node Package Manager[](#adding-yarn-npm-or-pnpm-as-your-node-package-manager "Direct link to Adding Yarn, NPM, or pnpm as your Node Package Manager")
 
 We recommend using [Corepack](https://github.com/nodejs/corepack/) to install and manage your Node
 Package Manager in Devbox. Corepack comes bundled with all recent Nodejs versions, and you can tell
@@ -42,15 +42,15 @@ To enable Corepack, set `DEVBOX_COREPACK_ENABLED` to `true` in your `devbox.json
 
 To disable Corepack, remove the `DEVBOX_COREPACK_ENABLED` variable from your devbox.json
 
-### Yarn[​](#yarn "Direct link to Yarn")
+### Yarn[](#yarn "Direct link to Yarn")
 
 [**Example Repo**](https://github.com/jetify-com/devbox?folder=examples/development/nodejs/nodejs-yarn)
 
-### pnpm[​](#pnpm "Direct link to pnpm")
+### pnpm[](#pnpm "Direct link to pnpm")
 
 [**Example Repo**](https://github.com/jetify-com/devbox?folder=examples/development/nodejs/nodejs-pnpm)
 
-## Installing Global Packages[​](#installing-global-packages "Direct link to Installing Global Packages")
+## Installing Global Packages[](#installing-global-packages "Direct link to Installing Global Packages")
 
 In some situations, you may want to install packages using `npm install --global`. This will fail in
 Devbox since the Nix Store is immutable.

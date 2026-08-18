@@ -4,7 +4,7 @@ sidebarTitle: "Testing Android Apps"
 description: "Run automated tests on Android devices and emulators. Set up Appium, configure your device, and execute your first Android test."
 ---
 
-## Prerequisites[​](#prerequisites "Direct link to Prerequisites")
+## Prerequisites[](#prerequisites "Direct link to Prerequisites")
 
 Before you can run tests on Android devices, you'll need to set up Appium:
 
@@ -37,12 +37,12 @@ Before you can run tests on Android devices, you'll need to set up Appium:
 
    You'll need to keep this server running in a separate terminal window while executing your tests.
 
-## Setting Up an Android Device[​](#setting-up-an-android-device "Direct link to Setting Up an Android Device")
+## Setting Up an Android Device[](#setting-up-an-android-device "Direct link to Setting Up an Android Device")
 
 Testpilot discovers Android devices through the Android Debug Bridge (adb). You have several options
 for creating test devices:
 
-### Option 1: Android Studio Emulator (Recommended)[​](#option-1-android-studio-emulator-recommended "Direct link to Option 1: Android Studio Emulator (Recommended)")
+### Option 1: Android Studio Emulator (Recommended)[](#option-1-android-studio-emulator-recommended "Direct link to Option 1: Android Studio Emulator (Recommended)")
 
 1. Download and install [Android Studio](https://developer.android.com/studio)
 2. Launch Android Studio and open the Device Manager
@@ -50,7 +50,7 @@ for creating test devices:
 4. Choose a system image (Android 12 or newer is recommended)
 5. Complete the setup and start the emulator
 
-### Option 2: Physical Device[​](#option-2-physical-device "Direct link to Option 2: Physical Device")
+### Option 2: Physical Device[](#option-2-physical-device "Direct link to Option 2: Physical Device")
 
 1. Enable Developer Options on your Android device:
    - Go to Settings > About Phone
@@ -62,7 +62,7 @@ for creating test devices:
 
 4. Accept any authorization prompts on your device
 
-### Option 3: Connecting with Emulator.wtf[​](#option-3-connecting-with-emulatorwtf "Direct link to Option 3: Connecting with Emulator.wtf")
+### Option 3: Connecting with Emulator.wtf[](#option-3-connecting-with-emulatorwtf "Direct link to Option 3: Connecting with Emulator.wtf")
 
 [emulator.wtf](https://emulator.wtf) lets you quickly spin up remote Android emulators, connect over
 ADB, and run your Android Unit and Testpilot tests on the remote device. You can connect Testpilot
@@ -76,7 +76,7 @@ to your `emulator.wtf` devices using the following steps:
    it to your local `adb`: `ew-cli start-session --device model=Pixel7,version=34,gpu=auto`
 5. You’re device is now ready to run Appium tests!
 
-## Creating an Android Test[​](#creating-an-android-test "Direct link to Creating an Android Test")
+## Creating an Android Test[](#creating-an-android-test "Direct link to Creating an Android Test")
 
 Create a test file (e.g., `android-test.pilot.yaml`) with the platform_config specifying your
 Android app package:
@@ -99,7 +99,7 @@ cases:
       - "Verify successful login"
 ```
 
-## Running Android Tests[​](#running-android-tests "Direct link to Running Android Tests")
+## Running Android Tests[](#running-android-tests "Direct link to Running Android Tests")
 
 To run a test on an Android device, use the following command:
 
@@ -113,7 +113,7 @@ For testing web content in Chrome on an Android device:
 testpilot test web-test.pilot.yaml --driver appium --os android --runtime chrome
 ```
 
-## Test Platform Configuration[​](#test-platform-configuration "Direct link to Test Platform Configuration")
+## Test Platform Configuration[](#test-platform-configuration "Direct link to Test Platform Configuration")
 
 The `platform_config` section lets you define the android app that you want to run your tests on.
 You can specify an app and URL for both browser based and native application tests

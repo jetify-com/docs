@@ -4,7 +4,7 @@ sidebarTitle: "Parallel Testing"
 description: "Speed up test execution by running tests in parallel. Configure concurrency for single machines and sharding across multiple workers."
 ---
 
-## Concurrency (single machine parallelism)[​](#concurrency-single-machine-parallelism "Direct link to Concurrency (single machine parallelism)")
+## Concurrency (single machine parallelism)[](#concurrency-single-machine-parallelism "Direct link to Concurrency (single machine parallelism)")
 
 When you set `--concurrency N`, Testpilot keeps up to N test files in flight on that machine. If you
 omit the flag, we apply a sensible default of 10.
@@ -26,7 +26,7 @@ testpilot test --concurrency 5 plans/
 testpilot test --concurrency 1 plans/
 ```
 
-## Sharding (splitting the suite across workers)[​](#sharding-splitting-the-suite-across-workers "Direct link to Sharding (splitting the suite across workers)")
+## Sharding (splitting the suite across workers)[](#sharding-splitting-the-suite-across-workers "Direct link to Sharding (splitting the suite across workers)")
 
 Sharding tells multiple independent processes or machines to each take a deterministic slice. You
 specify it as `current/total` with a 1-based shard index:
@@ -44,7 +44,7 @@ possible from the front. If 10 tests are split with `--shard 1/3`, shard 1 recei
 shards 2 and 3 receive 3 each. (The earlier shards may receive one extra when it does not divide
 cleanly.) There is no dynamic balancing yet; faster shards will simply finish earlier.
 
-### CI matrix example[​](#ci-matrix-example "Direct link to CI matrix example")
+### CI matrix example[](#ci-matrix-example "Direct link to CI matrix example")
 
 ```yaml
 strategy:
@@ -58,7 +58,7 @@ Each job now owns a quarter of the list. See the documentation on
 [GitLab Configuration](/docs/testpilot/integrations/gitlab-cicd) for more details on how to set up sharding in your CI
 pipeline.
 
-## Caveats and nuances[​](#caveats-and-nuances "Direct link to Caveats and nuances")
+## Caveats and nuances[](#caveats-and-nuances "Direct link to Caveats and nuances")
 
 **Flaky interaction**: If a test appears flaky only under parallel load, re-run it with
 `--concurrency 1`. If the flake disappears, you have a shared state or isolation problem.

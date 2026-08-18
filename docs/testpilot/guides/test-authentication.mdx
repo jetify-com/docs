@@ -4,7 +4,7 @@ sidebarTitle: "Testing Authentication"
 description: "Test authenticated features efficiently. Configure login credentials, set up authentication URLs, and reuse sessions across test cases."
 ---
 
-## Setting Login Credentials[​](#setting-login-credentials "Direct link to Setting Login Credentials")
+## Setting Login Credentials[](#setting-login-credentials "Direct link to Setting Login Credentials")
 
 Testpilot uses environment variables to securely manage your login credentials:
 
@@ -31,7 +31,7 @@ cases:
   - ... # omitted for clarity
 ```
 
-## Configuring Login URL [​](#configuring-login-url "Direct link to Configuring Login URL")
+## Configuring Login URL [](#configuring-login-url "Direct link to Configuring Login URL")
 
 To tell Testpilot where to log in, add a `login.url` field to your pilot file:
 
@@ -53,7 +53,7 @@ cases:
 The `login.url` parameter tells Testpilot where to perform the authentication before running your
 tests.
 
-## How Authentication Works For Websites[​](#how-authentication-works-for-websites "Direct link to How Authentication Works For Websites")
+## How Authentication Works For Websites[](#how-authentication-works-for-websites "Direct link to How Authentication Works For Websites")
 
 When you provide both a login URL and credentials, Testpilot will:
 
@@ -67,7 +67,7 @@ When you provide both a login URL and credentials, Testpilot will:
 This means you only authenticate once, and all your test cases benefit from the same authenticated
 session, saving time and reducing flakiness.
 
-## Example: Testing Authenticated Features in a Website[​](#example-testing-authenticated-features "Direct link to Example: Testing Authenticated Features in a Website")
+## Example: Testing Authenticated Features in a Website[](#example-testing-authenticated-features "Direct link to Example: Testing Authenticated Features in a Website")
 
 Here's a complete example of testing features that require authentication:
 

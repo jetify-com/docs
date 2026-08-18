@@ -4,7 +4,7 @@ sidebarTitle: "Adding Context"
 description: "Improve test accuracy by adding context to your Testpilot tests. Learn when and how to provide application details and requirements."
 ---
 
-## What is Context?[​](#what-is-context "Direct link to What is Context?")
+## What is Context?[](#what-is-context "Direct link to What is Context?")
 
 Context in Testpilot is additional information that helps the AI better understand:
 
@@ -16,11 +16,11 @@ Context in Testpilot is additional information that helps the AI better understa
 Context is passed to the AI model along with your test steps, helping it make better decisions
 during test execution.
 
-## Adding Context to Your Tests[​](#adding-context-to-your-tests "Direct link to Adding Context to Your Tests")
+## Adding Context to Your Tests[](#adding-context-to-your-tests "Direct link to Adding Context to Your Tests")
 
 You can add context at two levels in your pilot files:
 
-### 1. Global Context (Test Suite Level)[​](#1-global-context-test-suite-level "Direct link to 1. Global Context (Test Suite Level)")
+### 1. Global Context (Test Suite Level)[](#1-global-context-test-suite-level "Direct link to 1. Global Context (Test Suite Level)")
 
 Global context applies to all test cases in a file. Add it at the root level of your test file:
 
@@ -38,7 +38,7 @@ cases:
     # ...
 ```
 
-### 2. Test-Specific Context (Test Case Level)[​](#2-test-specific-context-test-case-level "Direct link to 2. Test-Specific Context (Test Case Level)")
+### 2. Test-Specific Context (Test Case Level)[](#2-test-specific-context-test-case-level "Direct link to 2. Test-Specific Context (Test Case Level)")
 
 Test-specific context applies only to a single test case:
 
@@ -59,9 +59,9 @@ cases:
       # ...
 ```
 
-## Best Practices for Adding Context[​](#best-practices-for-adding-context "Direct link to Best Practices for Adding Context")
+## Best Practices for Adding Context[](#best-practices-for-adding-context "Direct link to Best Practices for Adding Context")
 
-### Be Specific and Relevant[​](#be-specific-and-relevant "Direct link to Be Specific and Relevant")
+### Be Specific and Relevant[](#be-specific-and-relevant "Direct link to Be Specific and Relevant")
 
 Add context that directly helps with test execution:
 
@@ -72,7 +72,7 @@ context:
   - text: "The user menu is only visible after successful login"
 ```
 
-### Explain UI Components[​](#explain-ui-components "Direct link to Explain UI Components")
+### Explain UI Components[](#explain-ui-components "Direct link to Explain UI Components")
 
 Describe important UI elements and their behavior:
 
@@ -83,7 +83,7 @@ context:
   - text: "The product filter sidebar can be collapsed by clicking the X button"
 ```
 
-### Provide Business Rules[​](#provide-business-rules "Direct link to Provide Business Rules")
+### Provide Business Rules[](#provide-business-rules "Direct link to Provide Business Rules")
 
 Include relevant business logic or validation rules:
 
@@ -92,7 +92,7 @@ context:
   - text: "Promotional codes are case-sensitive and must be entered without spaces"
 ```
 
-### Specify Test Environment Details[​](#specify-test-environment-details "Direct link to Specify Test Environment Details")
+### Specify Test Environment Details[](#specify-test-environment-details "Direct link to Specify Test Environment Details")
 
 Include information about your test environment:
 
@@ -103,7 +103,7 @@ context:
   - text: "API responses may be delayed by 1-2 seconds in this environment"
 ```
 
-## When to Use Additional Context[​](#when-to-use-additional-context "Direct link to When to Use Additional Context")
+## When to Use Additional Context[](#when-to-use-additional-context "Direct link to When to Use Additional Context")
 
 Add extra context when:
 
