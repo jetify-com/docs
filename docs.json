@@ -9,8 +9,8 @@
   },
   "favicon": "/favicon.svg",
   "logo": {
-    "light": "/docs/images/logo/light.svg",
-    "dark": "/docs/images/logo/dark.svg",
+    "light": "/images/logo/light.svg",
+    "dark": "/images/logo/dark.svg",
     "href": "https://www.jetify.com/docs"
   },
   "navigation": {
@@ -19,7 +19,7 @@
         "product": "Home",
         "description": "Learn about our different products",
         "icon": "house",
-        "pages": ["docs/index"]
+        "pages": ["index"]
       },
       {
         "product": "Testpilot",
@@ -28,51 +28,48 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": ["docs/testpilot/index"]
+            "pages": ["testpilot/index"]
           },
           {
             "group": "Getting Started",
             "pages": [
-              "docs/testpilot/getting-started/index",
-              "docs/testpilot/install",
-              "docs/testpilot/getting-started/testing-web-apps",
-              "docs/testpilot/getting-started/testing-android-apps",
-              "docs/testpilot/getting-started/testing-ios-apps"
+              "testpilot/getting-started/index",
+              "testpilot/install",
+              "testpilot/getting-started/testing-web-apps",
+              "testpilot/getting-started/testing-android-apps",
+              "testpilot/getting-started/testing-ios-apps"
             ]
           },
           {
             "group": "Guides",
             "pages": [
-              "docs/testpilot/guides/index",
-              "docs/testpilot/guides/add-context-to-tests",
-              "docs/testpilot/guides/email-testing-mailosaur",
-              "docs/testpilot/guides/test-authentication",
-              "docs/testpilot/guides/parameterize-tests-environment-variables",
-              "docs/testpilot/guides/test-responsive-design",
-              "docs/testpilot/guides/parallel-testing"
+              "testpilot/guides/index",
+              "testpilot/guides/add-context-to-tests",
+              "testpilot/guides/email-testing-mailosaur",
+              "testpilot/guides/test-authentication",
+              "testpilot/guides/parameterize-tests-environment-variables",
+              "testpilot/guides/test-responsive-design",
+              "testpilot/guides/parallel-testing"
             ]
           },
           {
             "group": "Integrations",
-            "pages": [
-              "docs/testpilot/integrations/index",
-              "docs/testpilot/integrations/gitlab-cicd"
-            ]
+            "pages": ["testpilot/integrations/index", "testpilot/integrations/gitlab-cicd"]
           },
           {
             "group": "Advanced",
             "pages": [
-              "docs/testpilot/advanced/index",
-              "docs/testpilot/advanced/bash-tool",
-              "docs/testpilot/ai-test-generation",
-              "docs/testpilot/model-context-protocol"
+              "testpilot/advanced/index",
+              "testpilot/advanced/bash-tool",
+              "testpilot/ai-test-generation",
+              "testpilot/model-context-protocol"
             ]
           },
           {
             "group": "Evaluation",
             "pages": [
-              "docs/testpilot/evaluation/analyze-json-report-evaluations",
-              "docs/testpilot/evaluation/testpilot-json-report-reference"
+              "testpilot/evaluation/analyze-json-report-evaluations",
+              "testpilot/evaluation/testpilot-json-report-reference"
             ]
           },
           {
@@ -81,34 +78,34 @@
               {
                 "group": "CLI Reference",
                 "pages": [
-                  "docs/testpilot/reference/cli/index",
-                  "docs/testpilot/reference/cli/testpilot",
-                  "docs/testpilot/reference/cli/testpilot-auth",
-                  "docs/testpilot/reference/cli/testpilot-auth-login",
-                  "docs/testpilot/reference/cli/testpilot-auth-logout",
-                  "docs/testpilot/reference/cli/testpilot-auth-whoami",
-                  "docs/testpilot/reference/cli/testpilot-generate",
-                  "docs/testpilot/reference/cli/testpilot-install",
-                  "docs/testpilot/reference/cli/testpilot-report",
-                  "docs/testpilot/reference/cli/testpilot-report-merge",
-                  "docs/testpilot/reference/cli/testpilot-test",
-                  "docs/testpilot/reference/cli/testpilot-version",
-                  "docs/testpilot/reference/cli/testpilot-version-update"
+                  "testpilot/reference/cli/index",
+                  "testpilot/reference/cli/testpilot",
+                  "testpilot/reference/cli/testpilot-auth",
+                  "testpilot/reference/cli/testpilot-auth-login",
+                  "testpilot/reference/cli/testpilot-auth-logout",
+                  "testpilot/reference/cli/testpilot-auth-whoami",
+                  "testpilot/reference/cli/testpilot-generate",
+                  "testpilot/reference/cli/testpilot-install",
+                  "testpilot/reference/cli/testpilot-report",
+                  "testpilot/reference/cli/testpilot-report-merge",
+                  "testpilot/reference/cli/testpilot-test",
+                  "testpilot/reference/cli/testpilot-version",
+                  "testpilot/reference/cli/testpilot-version-update"
                 ]
               },
-              "docs/testpilot/pilotfile-reference"
+              "testpilot/pilotfile-reference"
             ]
           },
           {
             "group": "Best Practices",
             "pages": [
-              "docs/testpilot/best-practices/index",
-              "docs/testpilot/best-practices/write-effective-tests"
+              "testpilot/best-practices/index",
+              "testpilot/best-practices/write-effective-tests"
             ]
           },
           {
             "group": "Changelog",
-            "pages": ["docs/testpilot/changelog/index"]
+            "pages": ["testpilot/changelog/index"]
           }
         ]
       },
@@ -119,26 +116,26 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": ["docs/devbox/index"]
+            "pages": ["devbox/index"]
           },
           {
             "group": "Getting Started",
             "pages": [
-              "docs/devbox/installing-devbox/index",
-              "docs/devbox/quickstart/index",
-              "docs/devbox/devbox-global/index"
+              "devbox/installing-devbox/index",
+              "devbox/quickstart/index",
+              "devbox/devbox-global/index"
             ]
           },
           {
             "group": "Configuring your Project",
             "pages": [
-              "docs/devbox/guides/pinning-packages/index",
-              "docs/devbox/guides/platform-specific-packages/index",
-              "docs/devbox/guides/using-flakes/index",
-              "docs/devbox/guides/scripts/index",
-              "docs/devbox/guides/plugins/index",
-              "docs/devbox/guides/creating-plugins/index",
-              "docs/devbox/guides/services/index"
+              "devbox/guides/pinning-packages/index",
+              "devbox/guides/platform-specific-packages/index",
+              "devbox/guides/using-flakes/index",
+              "devbox/guides/scripts/index",
+              "devbox/guides/plugins/index",
+              "devbox/guides/creating-plugins/index",
+              "devbox/guides/services/index"
             ]
           },
           {
@@ -146,85 +143,85 @@
             "pages": [
               {
                 "group": "CI/CD Reference",
-                "pages": ["docs/devbox/continuous-integration/github-action/index"]
+                "pages": ["devbox/continuous-integration/github-action/index"]
               },
               {
                 "group": "CLI Reference",
                 "pages": [
-                  "docs/devbox/cli-reference/devbox/index",
-                  "docs/devbox/cli-reference/devbox-add/index",
-                  "docs/devbox/cli-reference/devbox-cache/index",
-                  "docs/devbox/cli-reference/devbox-cache-configure/index",
-                  "docs/devbox/cli-reference/devbox-cache-info/index",
-                  "docs/devbox/cli-reference/devbox-cache-upload/index",
-                  "docs/devbox/cli-reference/devbox-completion/index",
-                  "docs/devbox/cli-reference/devbox-completion-bash/index",
-                  "docs/devbox/cli-reference/devbox-completion-fish/index",
-                  "docs/devbox/cli-reference/devbox-completion-zsh/index",
-                  "docs/devbox/cli-reference/devbox-create/index",
-                  "docs/devbox/cli-reference/devbox-generate/index",
-                  "docs/devbox/cli-reference/devbox-generate-devcontainer/index",
-                  "docs/devbox/cli-reference/devbox-generate-direnv/index",
-                  "docs/devbox/cli-reference/devbox-generate-dockerfile/index",
-                  "docs/devbox/cli-reference/devbox-generate-readme/index",
-                  "docs/devbox/cli-reference/devbox-global/index",
-                  "docs/devbox/cli-reference/devbox-global-add/index",
-                  "docs/devbox/cli-reference/devbox-global-install/index",
-                  "docs/devbox/cli-reference/devbox-global-list/index",
-                  "docs/devbox/cli-reference/devbox-global-pull/index",
-                  "docs/devbox/cli-reference/devbox-global-push/index",
-                  "docs/devbox/cli-reference/devbox-global-rm/index",
-                  "docs/devbox/cli-reference/devbox-global-run/index",
-                  "docs/devbox/cli-reference/devbox-global-services/index",
-                  "docs/devbox/cli-reference/devbox-global-shellenv/index",
-                  "docs/devbox/cli-reference/devbox-global-update/index",
-                  "docs/devbox/cli-reference/devbox-info/index",
-                  "docs/devbox/cli-reference/devbox-init/index",
-                  "docs/devbox/cli-reference/devbox-install/index",
-                  "docs/devbox/cli-reference/devbox-rm/index",
-                  "docs/devbox/cli-reference/devbox-run/index",
-                  "docs/devbox/cli-reference/devbox-search/index",
-                  "docs/devbox/cli-reference/devbox-secrets/index",
-                  "docs/devbox/cli-reference/devbox-secrets-download/index",
-                  "docs/devbox/cli-reference/devbox-secrets-init/index",
-                  "docs/devbox/cli-reference/devbox-secrets-list/index",
-                  "docs/devbox/cli-reference/devbox-secrets-rm/index",
-                  "docs/devbox/cli-reference/devbox-secrets-set/index",
-                  "docs/devbox/cli-reference/devbox-secrets-upload/index",
-                  "docs/devbox/cli-reference/devbox-services/index",
-                  "docs/devbox/cli-reference/devbox-services-attach/index",
-                  "docs/devbox/cli-reference/devbox-services-ls/index",
-                  "docs/devbox/cli-reference/devbox-services-restart/index",
-                  "docs/devbox/cli-reference/devbox-services-start/index",
-                  "docs/devbox/cli-reference/devbox-services-stop/index",
-                  "docs/devbox/cli-reference/devbox-services-up/index",
-                  "docs/devbox/cli-reference/devbox-shell/index",
-                  "docs/devbox/cli-reference/devbox-shellenv/index",
-                  "docs/devbox/cli-reference/devbox-update/index",
-                  "docs/devbox/cli-reference/devbox-version/index",
-                  "docs/devbox/cli-reference/devbox-version-update/index"
+                  "devbox/cli-reference/devbox/index",
+                  "devbox/cli-reference/devbox-add/index",
+                  "devbox/cli-reference/devbox-cache/index",
+                  "devbox/cli-reference/devbox-cache-configure/index",
+                  "devbox/cli-reference/devbox-cache-info/index",
+                  "devbox/cli-reference/devbox-cache-upload/index",
+                  "devbox/cli-reference/devbox-completion/index",
+                  "devbox/cli-reference/devbox-completion-bash/index",
+                  "devbox/cli-reference/devbox-completion-fish/index",
+                  "devbox/cli-reference/devbox-completion-zsh/index",
+                  "devbox/cli-reference/devbox-create/index",
+                  "devbox/cli-reference/devbox-generate/index",
+                  "devbox/cli-reference/devbox-generate-devcontainer/index",
+                  "devbox/cli-reference/devbox-generate-direnv/index",
+                  "devbox/cli-reference/devbox-generate-dockerfile/index",
+                  "devbox/cli-reference/devbox-generate-readme/index",
+                  "devbox/cli-reference/devbox-global/index",
+                  "devbox/cli-reference/devbox-global-add/index",
+                  "devbox/cli-reference/devbox-global-install/index",
+                  "devbox/cli-reference/devbox-global-list/index",
+                  "devbox/cli-reference/devbox-global-pull/index",
+                  "devbox/cli-reference/devbox-global-push/index",
+                  "devbox/cli-reference/devbox-global-rm/index",
+                  "devbox/cli-reference/devbox-global-run/index",
+                  "devbox/cli-reference/devbox-global-services/index",
+                  "devbox/cli-reference/devbox-global-shellenv/index",
+                  "devbox/cli-reference/devbox-global-update/index",
+                  "devbox/cli-reference/devbox-info/index",
+                  "devbox/cli-reference/devbox-init/index",
+                  "devbox/cli-reference/devbox-install/index",
+                  "devbox/cli-reference/devbox-rm/index",
+                  "devbox/cli-reference/devbox-run/index",
+                  "devbox/cli-reference/devbox-search/index",
+                  "devbox/cli-reference/devbox-secrets/index",
+                  "devbox/cli-reference/devbox-secrets-download/index",
+                  "devbox/cli-reference/devbox-secrets-init/index",
+                  "devbox/cli-reference/devbox-secrets-list/index",
+                  "devbox/cli-reference/devbox-secrets-rm/index",
+                  "devbox/cli-reference/devbox-secrets-set/index",
+                  "devbox/cli-reference/devbox-secrets-upload/index",
+                  "devbox/cli-reference/devbox-services/index",
+                  "devbox/cli-reference/devbox-services-attach/index",
+                  "devbox/cli-reference/devbox-services-ls/index",
+                  "devbox/cli-reference/devbox-services-restart/index",
+                  "devbox/cli-reference/devbox-services-start/index",
+                  "devbox/cli-reference/devbox-services-stop/index",
+                  "devbox/cli-reference/devbox-services-up/index",
+                  "devbox/cli-reference/devbox-shell/index",
+                  "devbox/cli-reference/devbox-shellenv/index",
+                  "devbox/cli-reference/devbox-update/index",
+                  "devbox/cli-reference/devbox-version/index",
+                  "devbox/cli-reference/devbox-version-update/index"
                 ]
               },
-              "docs/devbox/configuration/index",
-              "docs/devbox/env-variables/index",
+              "devbox/configuration/index",
+              "devbox/env-variables/index",
               {
                 "group": "IDE Reference",
                 "pages": [
-                  "docs/devbox/ide-configuration/direnv/index",
-                  "docs/devbox/ide-configuration/eclipse/index",
-                  "docs/devbox/ide-configuration/vscode/index",
-                  "docs/devbox/ide-configuration/zed/index"
+                  "devbox/ide-configuration/direnv/index",
+                  "devbox/ide-configuration/eclipse/index",
+                  "devbox/ide-configuration/vscode/index",
+                  "devbox/ide-configuration/zed/index"
                 ]
               }
             ]
           },
           {
             "group": "Examples",
-            "pages": ["docs/devbox/devbox-examples/index"]
+            "pages": ["devbox/devbox-examples/index"]
           },
           {
             "group": "FAQ",
-            "pages": ["docs/devbox/faq/index"]
+            "pages": ["devbox/faq/index"]
           }
         ]
       },
@@ -235,14 +232,14 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": ["docs/nixhub/index"]
+            "pages": ["nixhub/index"]
           },
           {
             "group": "API Endpoints",
             "pages": [
-              "docs/nixhub/get-a-package/index",
-              "docs/nixhub/search-packages/index",
-              "docs/nixhub/resolve-a-package-version/index"
+              "nixhub/get-a-package/index",
+              "nixhub/search-packages/index",
+              "nixhub/resolve-a-package-version/index"
             ]
           }
         ]
@@ -254,68 +251,68 @@
         "groups": [
           {
             "group": "Overview",
-            "pages": ["docs/cloud/index"]
+            "pages": ["cloud/index"]
           },
           {
             "group": "Secrets",
             "pages": [
-              "docs/cloud/secrets/index",
+              "cloud/secrets/index",
               {
                 "group": "Dashboard Secrets",
-                "pages": ["docs/cloud/secrets/dashboard-secrets/index"]
+                "pages": ["cloud/secrets/dashboard-secrets/index"]
               },
               {
                 "group": "Secrets CLI",
-                "pages": ["docs/cloud/secrets/secrets-cli/index"]
+                "pages": ["cloud/secrets/secrets-cli/index"]
               }
             ]
           },
           {
             "group": "Cache",
             "pages": [
-              "docs/cloud/cache/index",
+              "cloud/cache/index",
               {
                 "group": "Authenticating",
-                "pages": ["docs/cloud/cache/authenticating/index"]
+                "pages": ["cloud/cache/authenticating/index"]
               },
               {
                 "group": "Usage",
-                "pages": ["docs/cloud/cache/usage/index"]
+                "pages": ["cloud/cache/usage/index"]
               },
               {
                 "group": "Prebuilt Cache",
-                "pages": ["docs/cloud/cache/prebuilt-cache/index"]
+                "pages": ["cloud/cache/prebuilt-cache/index"]
               }
             ]
           },
           {
             "group": "Deploying your Project with Jetify Deployments",
             "pages": [
-              "docs/cloud/deploys/index",
-              "docs/cloud/deploys/setup/index",
-              "docs/cloud/deploys/monitoring-deploys/index",
-              "docs/cloud/deploys/secrets/index",
-              "docs/cloud/deploys/custom-domains/index",
-              "docs/cloud/deploys/integrations/index"
+              "cloud/deploys/index",
+              "cloud/deploys/setup/index",
+              "cloud/deploys/monitoring-deploys/index",
+              "cloud/deploys/secrets/index",
+              "cloud/deploys/custom-domains/index",
+              "cloud/deploys/integrations/index"
             ]
           },
           {
             "group": "Dashboard",
             "pages": [
-              "docs/cloud/dashboard/index",
+              "cloud/dashboard/index",
               {
                 "group": "Creating Your Team",
-                "pages": ["docs/cloud/dashboard/creating-your-team/index"]
+                "pages": ["cloud/dashboard/creating-your-team/index"]
               },
               {
                 "group": "Inviting Members",
-                "pages": ["docs/cloud/dashboard/inviting-members/index"]
+                "pages": ["cloud/dashboard/inviting-members/index"]
               }
             ]
           },
           {
             "group": "FAQ",
-            "pages": ["docs/cloud/faq/index"]
+            "pages": ["cloud/faq/index"]
           }
         ]
       }
@@ -359,5 +356,12 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/docs/:slug*",
+      "destination": "/:slug*",
+      "permanent": true
+    }
+  ]
 }
